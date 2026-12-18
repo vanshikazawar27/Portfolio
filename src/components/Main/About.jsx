@@ -19,15 +19,16 @@ const About = () => (
                     who I am
                 </h3>
                 <p>
-                    My name is Vanshika Zawar, and I am a 3rd year B.Tech Computer Science Engineering student and a Full Stack Developer. I have a strong interest in software development and a deep curiosity for how technology can solve real-world problems.                </p>
+                    I'm Vanshika Zawar, a 3rd-year B.Tech Computer Science Engineering student, Full Stack Developer, and Co-Founder of The Code Vibes, a developer community focused on learning, collaboration, and innovation.                </p>
 
                 <p>
-                    I enjoy building web applications that combine creativity with functionality, and I am passionate about turning ideas into efficient, scalable, and user-friendly solutions. My work mainly focuses on full stack development using technologies like React, Node.js, Express, and MongoDB.                </p>
+                    I'm passionate about building meaningful digital experiences and transforming ideas into functional, scalable, and user-focused applications. With hands-on experience in React.js, Next.js, Node.js, Express.js, and MongoDB, I enjoy working across the full development stack to create modern web applications that combine thoughtful design with reliable functionality.               </p>
                 <p>
-                    I am continuously learning and exploring new technologies, with a particular interest in AI integration, system design, and problem-solving. I believe in writing clean, maintainable code and improving through consistent practice and real project experience.                </p>
+                    As Co-Founder of The Code Vibes, I actively contribute to building a growing developer ecosystem by encouraging collaboration, organizing technical initiatives, and creating opportunities for developers to learn, connect, and grow together.                </p>
                 <p>
-                    My goal is to grow as a developer who not only builds impactful applications but also understands user needs and delivers meaningful digital experiences.                </p>
-                
+                    Beyond development and community building, I'm interested in AI-powered solutions, system design, and software engineering best practices. I enjoy solving challenging problems, exploring emerging technologies, and continuously improving my skills through practical projects and collaboration.                </p>
+                <p>
+                    I believe great technology is not just about writing code — it's about solving real-world problems, empowering people, and creating experiences that make a difference.   </p>
 
                 <div className="mas-info">
                     
